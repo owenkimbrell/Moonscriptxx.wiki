@@ -2,7 +2,7 @@ Moonscript++ - A moonscript compiler
 
 Use in terminal
 moonxx 
-and -h for command list
+and help for command list
 
 Installation instructions on README.md
 
@@ -12,8 +12,7 @@ Alot more is comming as well.
 
 Moonscript++ Will automatically compile all .moon files found in directory to standalone executable's just run 
 
-moonxx
--c
+moonxx compile
 
 It will also output source of lua files and c files. The binaries are built using C. 
 
