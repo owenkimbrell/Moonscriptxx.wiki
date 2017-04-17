@@ -3,6 +3,6 @@
 **______________________________________________________**
 
 
-###Automatic compiler, just run the command in the directory###
+### Automatic compiler, just run the command in the directory ###
 
 **Moonscript++**
